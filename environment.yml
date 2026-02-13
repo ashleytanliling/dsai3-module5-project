@@ -1,0 +1,24 @@
+name: module5-project
+channels:
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - notebook
+  - pip:
+      - duckduckgo-search
+      - pypdf
+      - groq
+      - transformers>=4.35.0
+      - langchain-groq
+      - langchain-huggingface
+      - langchain-chroma
+      - langgraph
+      - langchain-community
+      - sentence-transformers
+      - unstructured[pdf]
+      - chromadb
+      - gradio
+      - langchain-text-splitters
+      - python-dotenv
+      - streamlit>=1.28.0

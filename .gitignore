@@ -1,0 +1,34 @@
+# Environment variables
+.env
+
+# Conda environment directory
+# Adjust 'module5-project-notebook' if you chose a different name
+module5-project-notebook/
+
+# ChromaDB persistence directory (both possible names)
+chroma_db/
+vector_dbs/
+
+# Python bytecode and compiled files
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+
+# Virtual environment (if using venv instead of conda)
+virtualenv/
+venc/
+env/
+.venv/
+venv/
+
+# Jupyter Notebook specific files
+.ipynb_checkpoints/
+
+# Other common temporary files
+*.log
+*.tmp
+
+# Google Drive specific temporary files
+.shortcut-targets-by-id/
+.Trash-0/
